@@ -1,0 +1,101 @@
+ID,Browser,Viewport,Target,Expected,Observed,DurationMs,Attempt,Status,Error,Evidence
+CS001,chromium,320x640,Video Compressor,,Cut Sempoi,2988,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS001-Video-Compressor-320x640-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS001-Video-Compressor-320x640-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS001-Video-Compressor-320x640-chromium/trace.zip
+CS002,chromium,320x640,Video Converter,,Cut Sempoi,4018,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS002-Video-Converter-320x640-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS002-Video-Converter-320x640-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS002-Video-Converter-320x640-chromium/trace.zip
+CS003,chromium,320x640,Video to Audio (WAV),,Editing Toolbox,3059,1,PASS,,
+CS004,chromium,320x640,Video to GIF,,Editing Toolbox,3512,1,PASS,,
+CS005,chromium,320x640,Image to Video,,Editing Toolbox,3180,1,PASS,,
+CS006,chromium,320x640,Video Resizer,,Editing Toolbox,2369,1,PASS,,
+CS007,chromium,320x640,Video Merger,,Editing Toolbox,3092,1,PASS,,
+CS008,chromium,320x640,Video Splitter,,Editing Toolbox,3069,1,PASS,,
+CS009,chromium,320x640,Audio Cutter,,Editing Toolbox,2438,1,PASS,,
+CS010,chromium,320x640,Frame Extractor,,Editing Toolbox,2684,1,PASS,,
+CS011,chromium,320x640,Video Speed Changer,,Editing Toolbox,2580,1,PASS,,
+CS012,chromium,320x640,Video Blur Editor,,Editing Toolbox,2717,1,PASS,,
+CS013,chromium,320x640,Video Metadata Viewer,,Editing Toolbox,2733,1,PASS,,
+CS014,chromium,320x640,Photo Compressor,,Cut Sempoi,2799,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS014-Photo-Compressor-320x640-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS014-Photo-Compressor-320x640-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS014-Photo-Compressor-320x640-chromium/trace.zip
+CS015,chromium,320x640,Photo Converter,,Cut Sempoi,2887,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS015-Photo-Converter-320x640-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS015-Photo-Converter-320x640-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS015-Photo-Converter-320x640-chromium/trace.zip
+CS016,chromium,320x640,Photo Resizer,,Editing Toolbox,2637,1,PASS,,
+CS017,chromium,320x640,Photo Collage Maker,,Editing Toolbox,2710,1,PASS,,
+CS018,chromium,320x640,Background Remover,,Editing Toolbox,2808,1,PASS,,
+CS019,chromium,320x640,Image to PNG,,Editing Toolbox,2690,1,PASS,,
+CS020,chromium,320x640,HEIC to JPG,,Editing Toolbox,2554,1,PASS,,
+CS021,chromium,320x640,JPG to PNG,,Editing Toolbox,2977,1,PASS,,
+CS022,chromium,320x640,Photo Quality Enhancer,,Editing Toolbox,2639,1,PASS,,
+CS023,chromium,320x640,Video Quality Enhancer,,Editing Toolbox,2756,1,PASS,,
+CS024,chromium,320x640,4K Upscaler,,Editing Toolbox,2453,1,PASS,,
+CS025,chromium,320x640,Create,,"{""inside"":false,""label"":""Exports""}",2566,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS025-Create-320x640-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS025-Create-320x640-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS025-Create-320x640-chromium/trace.zip
+CS026,chromium,390x844,Video Compressor,,Cut Sempoi,3084,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS026-Video-Compressor-390x844-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS026-Video-Compressor-390x844-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS026-Video-Compressor-390x844-chromium/trace.zip
+CS027,chromium,390x844,Video Converter,,Cut Sempoi,2807,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS027-Video-Converter-390x844-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS027-Video-Converter-390x844-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS027-Video-Converter-390x844-chromium/trace.zip
+CS028,chromium,390x844,Video to Audio (WAV),,Editing Toolbox,2656,1,PASS,,
+CS029,chromium,390x844,Video to GIF,,Editing Toolbox,2727,1,PASS,,
+CS030,chromium,390x844,Image to Video,,Editing Toolbox,2997,1,PASS,,
+CS031,chromium,390x844,Video Resizer,,Editing Toolbox,2686,1,PASS,,
+CS032,chromium,390x844,Video Merger,,Editing Toolbox,2738,1,PASS,,
+CS033,chromium,390x844,Video Splitter,,Editing Toolbox,2617,1,PASS,,
+CS034,chromium,390x844,Audio Cutter,,Editing Toolbox,2915,1,PASS,,
+CS035,chromium,390x844,Frame Extractor,,Editing Toolbox,2837,1,PASS,,
+CS036,chromium,390x844,Video Speed Changer,,Editing Toolbox,2424,1,PASS,,
+CS037,chromium,390x844,Video Blur Editor,,Editing Toolbox,2871,1,PASS,,
+CS038,chromium,390x844,Video Metadata Viewer,,Editing Toolbox,2513,1,PASS,,
+CS039,chromium,390x844,Photo Compressor,,Cut Sempoi,2865,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS039-Photo-Compressor-390x844-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS039-Photo-Compressor-390x844-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS039-Photo-Compressor-390x844-chromium/trace.zip
+CS040,chromium,390x844,Photo Converter,,Cut Sempoi,3000,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS040-Photo-Converter-390x844-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS040-Photo-Converter-390x844-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS040-Photo-Converter-390x844-chromium/trace.zip
+CS041,chromium,390x844,Photo Resizer,,Editing Toolbox,2722,1,PASS,,
+CS042,chromium,390x844,Photo Collage Maker,,Editing Toolbox,2601,1,PASS,,
+CS043,chromium,390x844,Background Remover,,Editing Toolbox,2841,1,PASS,,
+CS044,chromium,390x844,Image to PNG,,Editing Toolbox,2782,1,PASS,,
+CS045,chromium,390x844,HEIC to JPG,,Editing Toolbox,2618,1,PASS,,
+CS046,chromium,390x844,JPG to PNG,,Editing Toolbox,2936,1,PASS,,
+CS047,chromium,390x844,Photo Quality Enhancer,,Editing Toolbox,2638,1,PASS,,
+CS048,chromium,390x844,Video Quality Enhancer,,Editing Toolbox,2816,1,PASS,,
+CS049,chromium,390x844,4K Upscaler,,Editing Toolbox,3050,1,PASS,,
+CS050,chromium,390x844,Create,,"{""inside"":false,""label"":""Exports""}",3058,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS050-Create-390x844-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS050-Create-390x844-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS050-Create-390x844-chromium/trace.zip
+CS051,chromium,768x1024,Video Compressor,,Cut Sempoi,3434,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS051-Video-Compressor-768x1024-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS051-Video-Compressor-768x1024-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS051-Video-Compressor-768x1024-chromium/trace.zip
+CS052,chromium,768x1024,Video Converter,,Cut Sempoi,3432,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS052-Video-Converter-768x1024-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS052-Video-Converter-768x1024-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS052-Video-Converter-768x1024-chromium/trace.zip
+CS053,chromium,768x1024,Video to Audio (WAV),,Editing Toolbox,2764,1,PASS,,
+CS054,chromium,768x1024,Video to GIF,,Editing Toolbox,2831,1,PASS,,
+CS055,chromium,768x1024,Image to Video,,Editing Toolbox,3094,1,PASS,,
+CS056,chromium,768x1024,Video Resizer,,Editing Toolbox,2942,1,PASS,,
+CS057,chromium,768x1024,Video Merger,,Editing Toolbox,2997,1,PASS,,
+CS058,chromium,768x1024,Video Splitter,,Editing Toolbox,2616,1,PASS,,
+CS059,chromium,768x1024,Audio Cutter,,Editing Toolbox,2883,1,PASS,,
+CS060,chromium,768x1024,Frame Extractor,,Editing Toolbox,2757,1,PASS,,
+CS061,chromium,768x1024,Video Speed Changer,,Editing Toolbox,2749,1,PASS,,
+CS062,chromium,768x1024,Video Blur Editor,,Editing Toolbox,2926,1,PASS,,
+CS063,chromium,768x1024,Video Metadata Viewer,,Editing Toolbox,2813,1,PASS,,
+CS064,chromium,768x1024,Photo Compressor,,Cut Sempoi,2868,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS064-Photo-Compressor-768x1024-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS064-Photo-Compressor-768x1024-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS064-Photo-Compressor-768x1024-chromium/trace.zip
+CS065,chromium,768x1024,Photo Converter,,Cut Sempoi,3099,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS065-Photo-Converter-768x1024-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS065-Photo-Converter-768x1024-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS065-Photo-Converter-768x1024-chromium/trace.zip
+CS066,chromium,768x1024,Photo Resizer,,Editing Toolbox,2748,1,PASS,,
+CS067,chromium,768x1024,Photo Collage Maker,,Editing Toolbox,2619,1,PASS,,
+CS068,chromium,768x1024,Background Remover,,Editing Toolbox,2793,1,PASS,,
+CS069,chromium,768x1024,Image to PNG,,Editing Toolbox,2812,1,PASS,,
+CS070,chromium,768x1024,HEIC to JPG,,Editing Toolbox,2745,1,PASS,,
+CS071,chromium,768x1024,JPG to PNG,,Editing Toolbox,3063,1,PASS,,
+CS072,chromium,768x1024,Photo Quality Enhancer,,Editing Toolbox,2613,1,PASS,,
+CS073,chromium,768x1024,Video Quality Enhancer,,Editing Toolbox,2580,1,PASS,,
+CS074,chromium,768x1024,4K Upscaler,,Editing Toolbox,2787,1,PASS,,
+CS075,chromium,768x1024,Create,,"{""inside"":false,""label"":""Exports""}",2959,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS075-Create-768x1024-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS075-Create-768x1024-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS075-Create-768x1024-chromium/trace.zip
+CS076,chromium,1366x768,Video Compressor,,Cut Sempoi,3225,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS076-Video-Compressor-1366x768-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS076-Video-Compressor-1366x768-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS076-Video-Compressor-1366x768-chromium/trace.zip
+CS077,chromium,1366x768,Video Converter,,Cut Sempoi,3288,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS077-Video-Converter-1366x768-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS077-Video-Converter-1366x768-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS077-Video-Converter-1366x768-chromium/trace.zip
+CS078,chromium,1366x768,Video to Audio (WAV),,Editing Toolbox,2604,1,PASS,,
+CS079,chromium,1366x768,Video to GIF,,Editing Toolbox,2820,1,PASS,,
+CS080,chromium,1366x768,Image to Video,,Editing Toolbox,3007,1,PASS,,
+CS081,chromium,1366x768,Video Resizer,,Editing Toolbox,3105,1,PASS,,
+CS082,chromium,1366x768,Video Merger,,Editing Toolbox,3224,1,PASS,,
+CS083,chromium,1366x768,Video Splitter,,Editing Toolbox,3199,1,PASS,,
+CS084,chromium,1366x768,Audio Cutter,,Editing Toolbox,2916,1,PASS,,
+CS085,chromium,1366x768,Frame Extractor,,Editing Toolbox,3256,1,PASS,,
+CS086,chromium,1366x768,Video Speed Changer,,Editing Toolbox,3184,1,PASS,,
+CS087,chromium,1366x768,Video Blur Editor,,Editing Toolbox,2923,1,PASS,,
+CS088,chromium,1366x768,Video Metadata Viewer,,Editing Toolbox,2911,1,PASS,,
+CS089,chromium,1366x768,Photo Compressor,,Cut Sempoi,3120,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS089-Photo-Compressor-1366x768-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS089-Photo-Compressor-1366x768-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS089-Photo-Compressor-1366x768-chromium/trace.zip
+CS090,chromium,1366x768,Photo Converter,,Cut Sempoi,3276,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS090-Photo-Converter-1366x768-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS090-Photo-Converter-1366x768-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS090-Photo-Converter-1366x768-chromium/trace.zip
+CS091,chromium,1366x768,Photo Resizer,,Editing Toolbox,3000,1,PASS,,
+CS092,chromium,1366x768,Photo Collage Maker,,Editing Toolbox,3173,1,PASS,,
+CS093,chromium,1366x768,Background Remover,,Editing Toolbox,3068,1,PASS,,
+CS094,chromium,1366x768,Image to PNG,,Editing Toolbox,2764,1,PASS,,
+CS095,chromium,1366x768,HEIC to JPG,,Editing Toolbox,3054,1,PASS,,
+CS096,chromium,1366x768,JPG to PNG,,Editing Toolbox,3126,1,PASS,,
+CS097,chromium,1366x768,Photo Quality Enhancer,,Editing Toolbox,3297,1,PASS,,
+CS098,chromium,1366x768,Video Quality Enhancer,,Editing Toolbox,2787,1,PASS,,
+CS099,chromium,1366x768,4K Upscaler,,Editing Toolbox,2646,1,PASS,,
+CS100,chromium,1366x768,Create,,"{""inside"":false,""label"":""Exports""}",2756,1,FAIL,Error: expect(received).toBe(expected) // Object.is equality,tests/qa/out/artifacts/cut-sempoi-CS100-Create-1366x768-chromium/test-failed-1.png tests/qa/out/artifacts/cut-sempoi-CS100-Create-1366x768-chromium/error-context.md tests/qa/out/artifacts/cut-sempoi-CS100-Create-1366x768-chromium/trace.zip

@@ -1,0 +1,101 @@
+ID,Viewport,Target,Action,Expected,Observed,Result
+CS001,320x640,Video Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS002,320x640,Video Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS003,320x640,Video to Audio (WAV),Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS004,320x640,Video to GIF,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS005,320x640,Image to Video,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS006,320x640,Video Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS007,320x640,Video Merger,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS008,320x640,Video Splitter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS009,320x640,Audio Cutter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS010,320x640,Frame Extractor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS011,320x640,Video Speed Changer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS012,320x640,Video Blur Editor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS013,320x640,Video Metadata Viewer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS014,320x640,Photo Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS015,320x640,Photo Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS016,320x640,Photo Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS017,320x640,Photo Collage Maker,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS018,320x640,Background Remover,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS019,320x640,Image to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS020,320x640,HEIC to JPG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS021,320x640,JPG to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS022,320x640,Photo Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS023,320x640,Video Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS024,320x640,4K Upscaler,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS025,320x640,Create,Home > Create > Tab,Focus inside Create,Focus outside on Exports,FAIL
+CS026,390x844,Video Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS027,390x844,Video Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS028,390x844,Video to Audio (WAV),Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS029,390x844,Video to GIF,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS030,390x844,Image to Video,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS031,390x844,Video Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS032,390x844,Video Merger,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS033,390x844,Video Splitter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS034,390x844,Audio Cutter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS035,390x844,Frame Extractor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS036,390x844,Video Speed Changer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS037,390x844,Video Blur Editor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS038,390x844,Video Metadata Viewer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS039,390x844,Photo Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS040,390x844,Photo Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS041,390x844,Photo Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS042,390x844,Photo Collage Maker,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS043,390x844,Background Remover,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS044,390x844,Image to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS045,390x844,HEIC to JPG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS046,390x844,JPG to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS047,390x844,Photo Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS048,390x844,Video Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS049,390x844,4K Upscaler,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS050,390x844,Create,Home > Create > Tab,Focus inside Create,Focus outside on Exports,FAIL
+CS051,768x1024,Video Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS052,768x1024,Video Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS053,768x1024,Video to Audio (WAV),Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS054,768x1024,Video to GIF,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS055,768x1024,Image to Video,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS056,768x1024,Video Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS057,768x1024,Video Merger,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS058,768x1024,Video Splitter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS059,768x1024,Audio Cutter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS060,768x1024,Frame Extractor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS061,768x1024,Video Speed Changer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS062,768x1024,Video Blur Editor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS063,768x1024,Video Metadata Viewer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS064,768x1024,Photo Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS065,768x1024,Photo Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS066,768x1024,Photo Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS067,768x1024,Photo Collage Maker,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS068,768x1024,Background Remover,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS069,768x1024,Image to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS070,768x1024,HEIC to JPG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS071,768x1024,JPG to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS072,768x1024,Photo Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS073,768x1024,Video Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS074,768x1024,4K Upscaler,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS075,768x1024,Create,Home > Create > Tab,Focus inside Create,Focus outside on Exports,FAIL
+CS076,1366x768,Video Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS077,1366x768,Video Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS078,1366x768,Video to Audio (WAV),Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS079,1366x768,Video to GIF,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS080,1366x768,Image to Video,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS081,1366x768,Video Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS082,1366x768,Video Merger,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS083,1366x768,Video Splitter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS084,1366x768,Audio Cutter,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS085,1366x768,Frame Extractor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS086,1366x768,Video Speed Changer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS087,1366x768,Video Blur Editor,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS088,1366x768,Video Metadata Viewer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS089,1366x768,Photo Compressor,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS090,1366x768,Photo Converter,Home > All 24 > target > Back,Editing Toolbox,Cut Sempoi (Home),FAIL
+CS091,1366x768,Photo Resizer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS092,1366x768,Photo Collage Maker,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS093,1366x768,Background Remover,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS094,1366x768,Image to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS095,1366x768,HEIC to JPG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS096,1366x768,JPG to PNG,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS097,1366x768,Photo Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS098,1366x768,Video Quality Enhancer,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS099,1366x768,4K Upscaler,Home > All 24 > target > Back,Editing Toolbox,Editing Toolbox,PASS
+CS100,1366x768,Create,Home > Create > Tab,Focus inside Create,Focus outside on Exports,FAIL
